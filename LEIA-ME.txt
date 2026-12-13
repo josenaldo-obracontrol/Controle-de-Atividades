@@ -1,0 +1,19 @@
+OBRACONTROL PWA - DEMONSTRACAO
+
+Esta versao web pode ser instalada como atalho/app pelo navegador em Android e iPhone, DEPOIS de publicada em HTTPS.
+
+COMO PUBLICAR (GitHub Pages, site publico de demonstracao)
+1. Crie um repositorio separado para demonstracao (sem dados reais).
+2. Envie o CONTEUDO da pasta oc_pwa para a raiz do repositorio.
+3. No GitHub, Settings > Pages > Deploy from a branch > main / root > Save.
+4. Abra o endereco HTTPS mostrado em Pages.
+5. Android: Chrome > menu > Instalar app ou Adicionar a tela inicial.
+6. iPhone: Safari > Compartilhar > Adicionar a Tela de Inicio.
+
+IMPORTANTE
+- GitHub Pages publica o codigo em site acessivel ao publico, mesmo que o repositorio seja privado em alguns planos. Nao inclua senhas ou dados reais.
+- Login e apenas demonstrativo; qualquer senha ficticia entra.
+- Dados ficam localmente no navegador do aparelho. Nao sincronizam entre dispositivos.
+- O service worker armazena os arquivos de interface para uso offline apos a primeira visita online.
+- Nao e um sistema de producao, nao tem biometria, backend, permissoes reais ou fotos.
+- Para lancamento real, implementar autenticacao, autorizacao multiempresa, backup e sincronizacao segura.
